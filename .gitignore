@@ -1,0 +1,16 @@
+# LFS Source code tarballs and temporary build directories
+/sources/
+/build/
+
+# Compiled artifacts and disk images
+*.img
+*.qcow2
+*.vdi
+
+# Backups and temporary editor files
+*~
+*.swp
+.DS_Store
+
+# Local notes or scratchpads not meant for public commits
+local-scratch/
